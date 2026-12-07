@@ -1,0 +1,20 @@
+# Virtual environments & Python caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Build, dist, and local export artifacts
+build/
+dist/
+export/
+*.spec
+
+# Runtime user data & logs
+Data/
+data_path.ini
+*.db
+*.db-wal
+*.db-shm
+crash.log
